@@ -3,7 +3,7 @@ import ExperienceCard from "@/components/Mobile/ExperienceCard";
 import Card from "@/components/Card";
 import Image from "next/image";
 import "@/styles/experience.css";
-import TCGTestimonials from "@/components/Experience/TCGTestimonials";
+import Testimonials from "@/components/Experience/Testimonials";
 import PageTransition from "@/components/PageTransition";
 import { workExperiences } from "@/data/experience";
 
@@ -80,10 +80,10 @@ const Experience: React.FC = () => {
               // Stagger by position, capped so later entries do not wait long
               delay={`${Math.min(index + 1, 5) / 10}s`}
             >
-              {exp.hasTestimonials && (
+              {exp.testimonials && exp.testimonials.length > 0 && (
                 <>
                   <h2>Testimonials</h2>
-                  <TCGTestimonials />
+                  <Testimonials items={exp.testimonials} />
                 </>
               )}
               <h2>Achievements</h2>

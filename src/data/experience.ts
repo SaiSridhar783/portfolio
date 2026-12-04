@@ -1,3 +1,16 @@
+export interface Testimonial {
+  src: string;
+  alt: string;
+}
+
+const tcgTestimonials: Testimonial[] = [
+  { src: "/images/company/tcg/spot-award.jpg", alt: "TCG Spot Award Recognition" },
+  {
+    src: "/images/company/tcg/annual-excellence-award.jpeg",
+    alt: "TCG Annual Excellence Award",
+  },
+];
+
 // Shared by the experience page and llms-full.txt
 export const workExperiences = [
   {
@@ -18,7 +31,7 @@ export const workExperiences = [
       "Designed and automated 14+ ETL workflows for financial reporting, reconciliation, and multi-period aggregation (daily, monthly, and yearly), reducing report generation time from 3 hours to 10 minutes.",
       "Engineered a real-time Chinese-to-English audiovisual translation pipeline, processing live video and audio streams, and designed domain-specific ontologies to extract structured information and populate an enterprise knowledge graph for semantic search and AI-driven intelligence.",
     ],
-    hasTestimonials: true,
+    testimonials: tcgTestimonials,
   },
   {
     title: "Software Engineer",
@@ -37,7 +50,7 @@ export const workExperiences = [
       "Automated bidirectional synchronization between Microsoft Dynamics 365 and Jira using webhooks, eliminating manual updates and ensuring data consistency across project and effort records.",
       "Mentored 2 developers and 4 interns to deliver different full-stack solutions with FastAPI services and Next.js/React UI to streamline data management, increasing efficiency across 4 departments by 60%.",
     ],
-    hasTestimonials: true,
+    testimonials: tcgTestimonials,
   },
   {
     title: "SDE Intern",
@@ -52,6 +65,12 @@ export const workExperiences = [
       "Consolidated network hierarchies, eliminating 95% of data inconsistencies, while streamlining data export processes.",
       "Boosted data handling efficiency by 60% through bulk updates via CSV file uploads and downloads slashing manual work.",
     ],
+    testimonials: [
+      {
+        src: "/images/company/nobroker/experience-letter.png",
+        alt: "NoBroker SDE Intern Experience Letter",
+      },
+    ],
   },
   {
     title: "UI Development Intern",
@@ -64,6 +83,12 @@ export const workExperiences = [
       "Enhanced the user onboarding experience by adding filters for country selection and search functionalities for carriers.",
       "Implemented advanced filtering and nested search features, allowing users to efficiently navigate through the data.",
       "Improved search functionality with alphabetical sorting that persists through filters, enabling quicker user navigation.",
+    ],
+    testimonials: [
+      {
+        src: "/images/company/dotgo/internship-certificate.png",
+        alt: "Dotgo UI Development Intern Certificate",
+      },
     ],
   },
 ];
